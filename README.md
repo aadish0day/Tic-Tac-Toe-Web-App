@@ -1,134 +1,108 @@
-# Tic-Tac-Toe Web App
+# ⭕ Tic-Tac-Toe Pro
 
-This is a classic Tic-Tac-Toe game built with React, TypeScript, and Tailwind CSS. It's a simple, clean, and responsive web application that allows you to play against another player or an AI.
+[![React](https://img.shields.io/badge/React-18.3-blue?logo=react)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue?logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite)](https://vitejs.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## Features
+A modern, feature-rich Tic-Tac-Toe web application built with React and TypeScript. Challenge yourself against an unbeatable AI or play with a friend in this sleek, responsive version of the classic game.
 
-- **Player vs Player (PvP):** Play against a friend on the same device.
-- **Player vs AI:** Play against an AI with two difficulty levels:
-  - **Easy:** The AI makes random moves.
-  - **Hard:** The AI uses the minimax algorithm to make the best possible move.
-- **Score Tracking:** The game keeps track of the scores for Player X, Player O, and draws. The scores are saved in the browser's local storage.
-- **Responsive Design:** The game is playable on all screen sizes, from mobile phones to desktops.
-- **Clean UI:** The game has a clean and modern user interface, built with Tailwind CSS.
+![Project Preview](https://via.placeholder.com/1200x600?text=Tic-Tac-Toe+Pro+Preview)
 
-## Tech Stack
+## ✨ Features
 
-- **Frontend:**
-  - [React](https://react.dev/)
-  - [TypeScript](https://www.typescriptlang.org/)
-  - [Tailwind CSS](https://tailwindcss.com/)
-- **Build Tool:**
-  - [Vite](https://vitejs.dev/)
-- **Containerization:**
-  - [Docker](https://www.docker.com/)
-  - [Nginx](https://www.nginx.com/) (for serving the production build)
+- **🤖 Advanced AI System:**
+  - **Easy Mode:** Random moves for a casual experience.
+  - **Hard Mode:** Powered by the **Minimax Algorithm**—mathematically impossible to beat!
+- **👥 Local Multiplayer:** Play with a friend on the same device.
+- **📈 Score Persistence:** Track wins, losses, and draws across sessions using LocalStorage.
+- **✨ Polished UX:**
+  - Dynamic winning combination highlighting.
+  - Responsive design for all screen sizes.
+  - Smooth animations and real-time game status updates.
+- **🎨 Modern Design:** Clean aesthetic using Tailwind CSS and Lucide React icons.
 
-## Getting Started
+## 🛠️ Tech Stack
+
+- **Frontend:** React 18, TypeScript
+- **Styling:** Tailwind CSS, Lucide React (Icons)
+- **Algorithm:** Minimax (for Unbeatable AI)
+- **Build Tool:** Vite
+- **Deployment:** Docker & Nginx (Production ready)
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/en) (v20 or higher)
-- [npm](https://www.npmjs.com/)
-- [Docker](https://www.docker.com/) (optional, for running the containerized version)
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Docker](https://www.docker.com/) (Optional)
 
-### Installation and Running
+### Local Installation
 
 1. **Clone the repository:**
-
    ```bash
-   git clone https://github.com/Aadish-star/Tic-Tac-Toe-Web-App.git
-   cd tic-tac-toe-web-app
+   git clone https://github.com/your-username/Tic-Tac-Toe-Web-App.git
+   cd Tic-Tac-Toe-Web-App
    ```
 
 2. **Install dependencies:**
-
    ```bash
    npm install
    ```
 
-3. **Run the development server:**
-
+3. **Start the development server:**
    ```bash
    npm run dev
    ```
+   Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-   The application will be available at `http://localhost:5173`.
+### 🐳 Running with Docker
 
-### Building for Production
-
-To create a production build, run:
+Spin up a production-ready containerized version:
 
 ```bash
-npm run build
+docker-compose up -d --build
+```
+The application will be accessible at [http://localhost:3000](http://localhost:3000).
+
+## 📁 Project Structure
+
+```text
+Tic-Tac-Toe-Web-App/
+├── src/
+│   ├── components/       # UI Components (Board, Cell, GameControls)
+│   ├── utils/            # Game logic & AI (Minimax algorithm)
+│   ├── App.tsx           # Main game state management
+│   ├── index.css         # Styling & Tailwind setup
+│   └── main.tsx          # Entry point
+├── Dockerfile            # Multi-stage production build
+├── docker-compose.yml    # Docker orchestration
+└── tailwind.config.js    # UI styling configuration
 ```
 
-The optimized and minified files will be generated in the `dist` directory.
+## 🛠️ Scripts
 
-### Running with Docker
+- `npm run dev`: Launch development server.
+- `npm run build`: Generate production-ready assets.
+- `npm run lint`: Static analysis for code quality.
+- `npm run typecheck`: Run TypeScript compiler validation.
 
-You can also run the application using Docker.
+## 🤝 Contributing
 
-1. **Build the Docker image:**
+Love the game? Contributions are welcome! 
 
-   ```bash
-   docker-compose build
-   ```
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-2. **Run the Docker container:**
+## 📄 License
 
-   ```bash
-   docker-compose up -d
-   ```
-
-   The application will be available at `http://localhost:3000`.
-
-## Project Structure
-
-```
-/
-├── .dockerignore
-├── .gitignore
-├── docker-compose.yml
-├── Dockerfile
-├── eslint.config.js
-├── index.html
-├── nginx.conf
-├── package.json
-├── postcss.config.js
-├── tailwind.config.js
-├── tsconfig.app.json
-├── tsconfig.json
-├── tsconfig.node.json
-├── vite.config.ts
-└── src/
-    ├── App.tsx
-    ├── index.css
-    ├── main.tsx
-    ├── vite-env.d.ts
-    ├── components/
-    │   ├── Board.tsx
-    │   ├── Cell.tsx
-    │   └── GameControls.tsx
-    └── utils/
-        └── gameLogic.ts
-```
-
-- **`src/`:** Contains the main source code for the application.
-- **`src/components/`:** Contains the React components used in the application.
-- **`src/utils/`:** Contains the game logic, including the minimax algorithm for the AI.
-- **`public/`:** Contains the static assets for the application.
-- **`Dockerfile` and `docker-compose.yml`:** Used for containerizing the application.
-- **`nginx.conf`:** Nginx configuration for serving the production build.
-- **`vite.config.ts`:** Vite configuration file.
-- **`tailwind.config.js` and `postcss.config.js`:** Tailwind CSS configuration files.
-- **`tsconfig.json`:** TypeScript configuration file.
-- **`.eslintrc.cjs`:** ESLint configuration file.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-This project was bootstrapped with [Vite](https://vitejs.dev/).
-
-## Acknowledgement
-
-This project was created with the assistance of Gemini.
+Built with ❌ and ⭕ by [Your Name/Organization]
